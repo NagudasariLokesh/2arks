@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ARKS - Mission-Critical Embedded Systems for Defence & Aerospace</title>
+<meta name="description" content="ARKS is a defence-tech company engineering embedded systems, PCB solutions, and mission-critical electronics for defence, aerospace, and industrial applications.">
+<meta property="og:title" content="ARKS - Defence & Aerospace Embedded Systems">
+<meta property="og:description" content="Mission-critical embedded systems and defence electronics. Engineered in India. 15+ years of proven reliability.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://arks.in">
+<meta property="og:image" content="https://arks.in/assets/images/logo.png">
+<meta name="keywords" content="defence electronics India, embedded systems company, PCB manufacturing, defence technology solutions, aerospace electronics">
+<link rel="icon" type="image/png" href="assets/images/logo.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"ARKS","description":"Mission-critical embedded systems and defence electronics","url":"https://arks.in","areaServed":"India","industry":"Defence & Aerospace"}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+<div class="preloader">
+  <div class="preloader-ring"></div>
+  <div class="preloader-text">ARKS</div>
+</div>
+
+<nav class="nav">
+  <div class="container">
+    <a href="index.html" class="nav-logo"><img src="assets/images/logo.png" alt="ARKS">ARKS</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="products.html">Products</a>
+      <a href="services.html">Services</a>
+      <a href="rd.html">R&amp;D</a>
+      <a href="careers.html">Careers</a>
+      <a href="contact.html" class="nav-cta">Contact</a>
+    </div>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<section class="hero">
+  <canvas id="hero-canvas"></canvas>
+  <div class="hero-overlay"></div>
+  <div class="radar-container">
+    <div class="radar-sweep"></div>
+    <div class="radar-sweep"></div>
+    <div class="radar-sweep"></div>
+    <div class="radar-sweep"></div>
+    <div class="radar-arm"></div>
+    <div class="scan-line"></div>
+  </div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge"><span class="hero-badge-dot"></span>Defence Electronics &bull; Embedded Systems</div>
+      <h1 class="hero-title">Mission-Critical Embedded Systems for <span class="highlight">Defence &amp; Aerospace</span></h1>
+      <p class="hero-desc">We design and manufacture embedded hardware and defence electronics for programmes that cannot afford failure. 15 years of serving India's defence and aerospace sectors with zero-compromise engineering.</p>
+      <div class="hero-cta">
+        <a href="products.html" class="btn btn-primary">View Capabilities</a>
+        <a href="contact.html" class="btn btn-secondary">Contact Us</a>
+        <a href="services.html" class="btn btn-ghost">Explore Services</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="overview-grid">
+      <div class="reveal">
+        <span class="section-label">Who We Are</span>
+        <h2 class="section-title">Engineering Trust for Critical Systems</h2>
+        <p style="color:var(--text-dim); font-size:1.05rem; line-height:1.75; margin-bottom:16px;">ARKS is an Indian defence-technology company specialising in embedded systems, PCB design, and defence electronics. We work with organisations that need hardware they can trust in the most demanding environments.</p>
+        <p style="color:var(--text-dim); font-size:1.05rem; line-height:1.75;">From DRDO and ISRO to industrial OEMs, our clients rely on us to deliver systems that work. Every time. No excuses.</p>
+      </div>
+      <div class="overview-stats reveal">
+        <div class="stat-item">
+          <div class="stat-number"><span class="count-up" data-target="15" data-suffix="+"></span></div>
+          <div class="stat-label">Years in Defence &amp; Aerospace</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number"><span class="count-up" data-target="6" data-suffix=""></span></div>
+          <div class="stat-label">Major Defence Programmes</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number"><span class="count-up" data-target="125" data-suffix="K+"></span></div>
+          <div class="stat-label">PCBs Delivered</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number"><span class="count-up" data-target="99.7" data-suffix="%" data-prefix=""></span></div>
+          <div class="stat-label">Quality &amp; Reliability Rate</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="text-center" style="margin-bottom:48px;">
+      <span class="section-label">Trusted By</span>
+      <h2 class="section-title">Defence &amp; Aerospace Partners</h2>
+      <p class="section-sub" style="margin:0 auto;">We are proud to work with India's leading defence organisations, aerospace agencies, and industrial OEMs on mission-critical programmes.</p>
+    </div>
+    <div class="client-grid stagger-children">
+      <div class="client-item"><span class="client-name">DRDO</span><span class="client-desc">Defence Research &amp; Development Organisation</span></div>
+      <div class="client-item"><span class="client-name">ISRO</span><span class="client-desc">Indian Space Research Organisation</span></div>
+      <div class="client-item"><span class="client-name">HAL</span><span class="client-desc">Hindustan Aeronautics Limited</span></div>
+      <div class="client-item"><span class="client-name">BEL</span><span class="client-desc">Bharat Electronics Limited</span></div>
+      <div class="client-item"><span class="client-name">Indian Navy</span><span class="client-desc">Naval Systems &amp; Electronics</span></div>
+      <div class="client-item"><span class="client-name">Indian Army</span><span class="client-desc">Ground Systems &amp; Communications</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark">
+  <div class="container">
+    <div class="text-center" style="margin-bottom:48px;">
+      <span class="section-label">What We Do</span>
+      <h2 class="section-title">Core Capabilities</h2>
+      <p class="section-sub" style="margin:0 auto;">From board-level design to full system integration. We cover the complete lifecycle of defence and industrial electronics.</p>
+    </div>
+    <div class="grid-3 stagger-children">
+      <div class="card">
+        <div class="card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f55219" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="3"/><circle cx="12" cy="12" r="3"/><path d="M12 5v3M12 16v3M5 12h3M16 12h3"/></svg></div>
+        <h3>Embedded Systems</h3>
+        <p>Custom embedded hardware and firmware for defence and aerospace. ARM, RISC-V, FPGA. From concept to production-ready systems.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f55219" stroke-width="1.5"><path d="M4 4h16v16H4z"/><path d="M4 9h16M9 4v16"/><circle cx="12" cy="12" r="2"/></svg></div>
+        <h3>PCB Design &amp; Manufacturing</h3>
+        <p>High-reliability PCB design and fabrication. Multilayer up to 24 layers. RF, flex-rigid, HDI. IPC Class 2 and 3 certified.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f55219" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
+        <h3>Defence Electronics</h3>
+        <p>Rugged mission computers, weapon control interfaces, and communication modules built to MIL-STD-810 and MIL-STD-461 standards.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f55219" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+        <h3>Manufacturing</h3>
+        <p>ISO 9001 and AS9100D certified facility. SMT assembly, conformal coating, potting, and full box-build. Low to medium volume with fast turnaround.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f55219" stroke-width="1.5"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>
+        <h3>Testing &amp; Validation</h3>
+        <p>Environmental stress screening, thermal cycling, vibration, and functional test. Every board is qualified before it ships. No exceptions.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f55219" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+        <h3>R&amp;D Services</h3>
+        <p>Innovation partnerships for next-generation defence technology. From proof-of-concept to working prototype. We help you move fast.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="text-center" style="margin-bottom:48px;">
+      <span class="section-label">Why ARKS</span>
+      <h2 class="section-title">Built for Missions That Matter</h2>
+      <p class="section-sub" style="margin:0 auto;">We do not cut corners. Every system we build is designed, tested, and certified for the most demanding environments. Here is why defence and aerospace organisations trust us.</p>
+    </div>
+    <div class="grid-4 stagger-children">
+      <div class="card" style="text-align:center;">
+        <div style="font-size:2.4rem; margin-bottom:16px; line-height:1;">&#9200;</div>
+        <h3>15+ Years</h3>
+        <p>Delivering defence and aerospace engineering projects continuously since 2009.</p>
+      </div>
+      <div class="card" style="text-align:center;">
+        <div style="font-size:2.4rem; margin-bottom:16px; line-height:1;">&#9989;</div>
+        <h3>99.7% Quality</h3>
+        <p>Field-proven reliability across thousands of delivered boards and systems.</p>
+      </div>
+      <div class="card" style="text-align:center;">
+        <div style="font-size:2.4rem; margin-bottom:16px; line-height:1;">&#127470;&#127475;</div>
+        <h3>Indigenous</h3>
+        <p>Designed and manufactured in India. Fully Make in India compliant. No offshore dependencies.</p>
+      </div>
+      <div class="card" style="text-align:center;">
+        <div style="font-size:2.4rem; margin-bottom:16px; line-height:1;">&#128737;</div>
+        <h3>MIL-STD Capable</h3>
+        <p>MIL-STD-810, MIL-STD-461, and defence-grade design practices as standard.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark">
+  <div class="container">
+    <div class="text-center" style="margin-bottom:48px;">
+      <span class="section-label">Where We Work</span>
+      <h2 class="section-title">Industry Applications</h2>
+      <p class="section-sub" style="margin:0 auto;">Our systems are deployed across the full spectrum of defence and industrial environments. From the bottom of the ocean to low Earth orbit.</p>
+    </div>
+    <div class="industry-grid stagger-children">
+      <div class="industry-card">
+        <div class="industry-icon">&#9992;</div>
+        <h4>Defence</h4>
+        <p>Mission computers, weapon control interfaces, rugged communication systems, and avionics for ground and airborne platforms.</p>
+      </div>
+      <div class="industry-card">
+        <div class="industry-icon">&#128640;</div>
+        <h4>Aerospace</h4>
+        <p>Satellite bus electronics, launch vehicle subsystems, telemetry modules, and ground support equipment.</p>
+      </div>
+      <div class="industry-card">
+        <div class="industry-icon">&#9881;</div>
+        <h4>Industrial Automation</h4>
+        <p>Custom embedded controllers, PLC alternatives, and industrial IoT hardware for smart manufacturing.</p>
+      </div>
+      <div class="industry-card">
+        <div class="industry-icon">&#9873;</div>
+        <h4>Naval Systems</h4>
+        <p>Ruggedised electronics for ships, submarines, sonar systems, and coastal surveillance applications.</p>
+      </div>
+      <div class="industry-card">
+        <div class="industry-icon">&#128246;</div>
+        <h4>Communication</h4>
+        <p>Secure tactical communication hardware, encrypted data links, and software-defined radio platforms.</p>
+      </div>
+      <div class="industry-card">
+        <div class="industry-icon">&#129302;</div>
+        <h4>Embedded AI</h4>
+        <p>Edge AI and machine learning acceleration hardware for real-time defence and surveillance applications.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="text-center" style="margin-bottom:48px;">
+      <span class="section-label">Certifications &amp; Trust</span>
+      <h2 class="section-title">Standards We Build To</h2>
+      <p class="section-sub" style="margin:0 auto;">Certifications are not decorations. They are commitments we make to every customer. Every board we build meets these standards.</p>
+    </div>
+    <div class="trust-grid stagger-children">
+      <div class="trust-item"><div class="icon">&#9989;</div><span>ISO 9001:2015</span></div>
+      <div class="trust-item"><div class="icon">&#9992;</div><span>AS9100D</span></div>
+      <div class="trust-item"><div class="icon">&#128737;</div><span>MIL-STD Compliant</span></div>
+      <div class="trust-item"><div class="icon">&#127470;&#127475;</div><span>Make in India</span></div>
+      <div class="trust-item"><div class="icon">&#128188;</div><span>MSME Registered</span></div>
+      <div class="trust-item"><div class="icon">&#128308;</div><span>Defence Approved</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark">
+  <div class="container">
+    <div class="text-center" style="margin-bottom:48px;">
+      <span class="section-label">Innovation</span>
+      <h2 class="section-title">Projects &amp; R&amp;D</h2>
+      <p class="section-sub" style="margin:0 auto;">We invest in research that solves real problems. Our lab is working on the technologies that will define the next generation of defence systems.</p>
+    </div>
+    <div class="grid-3 stagger-children">
+      <div class="card">
+        <div class="card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f55219" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="3"/><path d="M6 12h12"/><path d="M12 6v12"/></svg></div>
+        <h3>Secure Communication Module</h3>
+        <p>Encrypted data link module for tactical battlefield communications. AES-256. Currently in field trials with a defence customer.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f55219" stroke-width="1.5"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 4v16M15 4v16M4 9h16M4 15h16"/></svg></div>
+        <h3>Rugged Mission Computer</h3>
+        <p>MIL-STD-810G certified mission computer for armoured vehicle applications. Deployed across multiple platforms.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f55219" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg></div>
+        <h3>Satellite Telemetry System</h3>
+        <p>Miniature telemetry and tracking system for small satellite programmes. Currently in qualification testing.</p>
+      </div>
+    </div>
+    <div class="text-center mt-32">
+      <a href="rd.html" class="btn btn-secondary">View All Projects</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="careers-preview">
+      <div class="reveal">
+        <span class="section-label">Join Us</span>
+        <h2 class="section-title">Build the Next Generation of Defence Technology</h2>
+        <p style="color:var(--text-dim); font-size:1.05rem; line-height:1.7; margin-bottom:24px;">We are looking for engineers who care about quality. People who want to work on systems that actually ship and make a difference. If that sounds like you, we should talk.</p>
+        <a href="careers.html" class="btn btn-primary">View Open Positions</a>
+      </div>
+      <div class="reveal">
+        <div style="display:flex; flex-direction:column; gap:12px;">
+          <div style="display:flex; align-items:center; justify-content:space-between; padding:16px 20px; background:var(--card-bg); border:1px solid var(--glass-border); border-radius:var(--radius); transition:var(--transition);">
+            <div>
+              <div style="font-weight:500; color:#fff; margin-bottom:4px;">Senior Embedded Engineer</div>
+              <div style="font-size:0.82rem; color:var(--text-dim);">Bangalore &bull; Full-time</div>
+            </div>
+            <span style="color:var(--accent-1); font-size:1.2rem;">&rarr;</span>
+          </div>
+          <div style="display:flex; align-items:center; justify-content:space-between; padding:16px 20px; background:var(--card-bg); border:1px solid var(--glass-border); border-radius:var(--radius); transition:var(--transition);">
+            <div>
+              <div style="font-weight:500; color:#fff; margin-bottom:4px;">PCB Design Engineer</div>
+              <div style="font-size:0.82rem; color:var(--text-dim);">Bangalore &bull; Full-time</div>
+            </div>
+            <span style="color:var(--accent-1); font-size:1.2rem;">&rarr;</span>
+          </div>
+          <div style="display:flex; align-items:center; justify-content:space-between; padding:16px 20px; background:var(--card-bg); border:1px solid var(--glass-border); border-radius:var(--radius); transition:var(--transition);">
+            <div>
+              <div style="font-weight:500; color:#fff; margin-bottom:4px;">Firmware Developer</div>
+              <div style="font-size:0.82rem; color:var(--text-dim);">Bangalore &bull; Full-time</div>
+            </div>
+            <span style="color:var(--accent-1); font-size:1.2rem;">&rarr;</span>
+          </div>
+          <div style="display:flex; align-items:center; justify-content:space-between; padding:16px 20px; background:var(--card-bg); border:1px solid var(--glass-border); border-radius:var(--radius); transition:var(--transition);">
+            <div>
+              <div style="font-weight:500; color:#fff; margin-bottom:4px;">Hardware Design Intern</div>
+              <div style="font-size:0.82rem; color:var(--text-dim);">Bangalore &bull; Internship</div>
+            </div>
+            <span style="color:var(--accent-1); font-size:1.2rem;">&rarr;</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-section">
+  <div class="container">
+    <h2>Ready to Start a Project?</h2>
+    <p>Tell us what you need. We will respond within 24 hours with a technical assessment and a ballpark estimate.</p>
+    <div class="cta-buttons">
+      <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+      <a href="products.html" class="btn btn-secondary">Explore Products</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo"><img src="assets/images/logo.png" alt="ARKS" style="height:32px;">ARKS</a>
+        <p>Mission-critical embedded systems and defence electronics. Engineered in India for the world.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <div class="footer-links">
+          <a href="about.html">About Us</a>
+          <a href="products.html">Products</a>
+          <a href="services.html">Services</a>
+          <a href="rd.html">R&amp;D</a>
+        </div>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <div class="footer-links">
+          <a href="careers.html">Careers</a>
+          <a href="contact.html">Contact</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+        </div>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <div class="footer-links">
+          <a href="mailto:info@arks.in">info@arks.in</a>
+          <a href="tel:+9180XXXXXXXX">+91 80 XXXX XXXX</a>
+          <span style="color:var(--text-dim); font-size:0.88rem;">Bangalore, India</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 ARKS. All rights reserved.</p>
+      <div class="footer-social">
+        <a href="#" aria-label="LinkedIn">in</a>
+        <a href="#" aria-label="Twitter">X</a>
+        <a href="#" aria-label="YouTube">YT</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/hero.js"></script>
+</body>
+</html>
